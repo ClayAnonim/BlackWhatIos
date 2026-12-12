@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 760" width="380" height="760" role="img" aria-label="BlackWhat Chat Room Liquid Glass Chrome and Messaging UI">
+  <defs>
+    <linearGradient id="chatBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070B0E"/>
+      <stop offset="100%" stop-color="#0B1217"/>
+    </linearGradient>
+    <linearGradient id="glassChrome" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#27323A" stop-opacity="0.90"/>
+      <stop offset="100%" stop-color="#141B20" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="outBubble" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14583B"/>
+      <stop offset="100%" stop-color="#0E442D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Phone Frame -->
+  <rect x="4" y="4" width="372" height="752" rx="44" fill="url(#chatBg)" stroke="#263038" stroke-width="2"/>
+
+  <!-- Subtle dark wallpaper pattern dots -->
+  <g opacity="0.06" fill="#21C063">
+    <circle cx="54" cy="180" r="3"/><circle cx="144" cy="210" r="2"/><circle cx="290" cy="175" r="3"/>
+    <circle cx="88" cy="340" r="2"/><circle cx="240" cy="310" r="3"/><circle cx="330" cy="400" r="2"/>
+    <circle cx="62" cy="510" r="2.5"/><circle cx="195" cy="480" r="2"/><circle cx="305" cy="560" r="3"/>
+  </g>
+
+  <!-- Status Bar -->
+  <text x="34" y="34" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="13" font-weight="600">09:41</text>
+  <rect x="148" y="18" width="84" height="22" rx="11" fill="#040608" stroke="#1E272E" stroke-width="1"/>
+  <circle cx="218" cy="29" r="4" fill="#13222B"/>
+  <rect x="328" y="22" width="22" height="11" rx="3" fill="none" stroke="#A0ADB6" stroke-width="1.3"/>
+  <rect x="330" y="24" width="16" height="7" rx="1.5" fill="#21C063"/>
+
+  <!-- Top Progressive Header Scrim -->
+  <rect x="6" y="48" width="368" height="68" fill="#080C0F" fill-opacity="0.72"/>
+
+  <!-- Floating Back Pill (< 3) -->
+  <rect x="18" y="60" width="54" height="40" rx="20" fill="url(#glassChrome)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <path d="M36 74 l-6 6 l6 6" fill="none" stroke="#F2F4F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="49" y="85" text-anchor="middle" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14" font-weight="600">3</text>
+
+  <!-- Contact Header Glass Pill -->
+  <rect x="78" y="58" width="168" height="44" rx="22" fill="url(#glassChrome)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <circle cx="99" cy="80" r="15" fill="#1D382B" stroke="#21C063" stroke-opacity="0.5"/>
+  <text x="99" y="84.5" text-anchor="middle" fill="#21C063" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12" font-weight="700">BW</text>
+  <text x="122" y="77" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14" font-weight="600">BlackWhat Core</text>
+  <circle cx="125" cy="90" r="3" fill="#21C063"/>
+  <text x="132" y="93.5" fill="#21C063" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="500">online • E2EE</text>
+
+  <!-- Merged Liquid Glass Call Group (Video + Voice) -->
+  <rect x="252" y="60" width="74" height="40" rx="20" fill="url(#glassChrome)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <rect x="264" y="74" width="13" height="11" rx="2.5" fill="none" stroke="#F2F4F7" stroke-width="1.5"/>
+  <polygon points="278,76 283,73.5 283,85.5 278,83" fill="none" stroke="#F2F4F7" stroke-width="1.4" stroke-linejoin="round"/>
+  <line x1="290" y1="69" x2="290" y2="91" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <path d="M303 74 c1.2 -0.8 2.4 0 3 1.2 l0.6 1.4 c0.3 0.7 0 1.6 -0.5 2 l-0.8 0.6 c0.8 1.6 2 2.8 3.6 3.6 l0.6 -0.8 c0.4 -0.5 1.3 -0.8 2 -0.5 l1.4 0.6 c1.2 0.6 2 1.8 1.2 3 c-1 1.4 -2.8 1.8 -4.6 1.1 c-3.3 -1.4 -6.1 -4.2 -7.5 -7.5 c-0.7 -1.8 -0.3 -3.6 1 -4.7 z" fill="none" stroke="#F2F4F7" stroke-width="1.5"/>
+
+  <!-- Overflow Circle Button -->
+  <circle cx="348" cy="80" r="18" fill="url(#glassChrome)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <circle cx="348" cy="74" r="1.5" fill="#F2F4F7"/>
+  <circle cx="348" cy="80" r="1.5" fill="#F2F4F7"/>
+  <circle cx="348" cy="86" r="1.5" fill="#F2F4F7"/>
+
+  <!-- Date & Encryption Pill -->
+  <rect x="148" y="122" width="84" height="22" rx="11" fill="#141B20" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <text x="190" y="137" text-anchor="middle" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11" font-weight="600">Today</text>
+
+  <rect x="46" y="154" width="288" height="38" rx="12" fill="#141B20" fill-opacity="0.86" stroke="#21C063" stroke-opacity="0.22"/>
+  <text x="190" y="170" text-anchor="middle" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10.5">Messages and calls are end-to-end encrypted directly</text>
+  <text x="190" y="184" text-anchor="middle" fill="#21C063" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10.5">via local native Rust core — zero relay VPS.</text>
+
+  <!-- Incoming Bubble 1 -->
+  <rect x="20" y="210" width="248" height="66" rx="18" fill="#1A2229" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <text x="34" y="232" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14">How does the native engine stay fast</text>
+  <text x="34" y="251" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14">on both 32-bit and 64-bit devices?</text>
+  <text x="254" y="268" text-anchor="end" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10.5">09:38</text>
+
+  <!-- Outgoing Bubble with Reply Quote -->
+  <rect x="74" y="290" width="286" height="106" rx="18" fill="url(#outBubble)" stroke="#21C063" stroke-opacity="0.32"/>
+  <rect x="86" y="300" width="262" height="34" rx="8" fill="#0B2E20"/>
+  <rect x="86" y="300" width="4" height="34" rx="2" fill="#21C063"/>
+  <text x="98" y="315" fill="#21C063" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="600">BlackWhat Core</text>
+  <text x="98" y="329" fill="#B8D4C5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11">How does the native engine stay fast...</text>
+  <text x="88" y="355" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14">Compiled directly to ARM64 &amp; ARMv7</text>
+  <text x="88" y="374" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14">with zero-copy JNI and local Room.</text>
+  <text x="326" y="389" text-anchor="end" fill="#B8D4C5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10.5">09:39</text>
+  <path d="M332 385 l3 3 l5.5 -5.5 M337 385 l3 3 l5.5 -5.5" fill="none" stroke="#53BDEB" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Incoming Voice Note Bubble -->
+  <rect x="20" y="410" width="244" height="62" rx="18" fill="#1A2229" stroke="#FFFFFF" stroke-opacity="0.08"/>
+  <circle cx="46" cy="441" r="15" fill="#21C063"/>
+  <polygon points="43,435 53,441 43,447" fill="#08140D"/>
+  <!-- Waveform bars -->
+  <g fill="#21C063">
+    <rect x="70" y="437" width="3" height="8" rx="1.5"/>
+    <rect x="76" y="432" width="3" height="18" rx="1.5"/>
+    <rect x="82" y="428" width="3" height="26" rx="1.5"/>
+    <rect x="88" y="434" width="3" height="14" rx="1.5"/>
+    <rect x="94" y="430" width="3" height="22" rx="1.5"/>
+    <rect x="100" y="436" width="3" height="10" rx="1.5"/>
+    <rect x="106" y="429" width="3" height="24" rx="1.5"/>
+    <rect x="112" y="433" width="3" height="16" rx="1.5"/>
+    <rect x="118" y="437" width="3" height="8" rx="1.5"/>
+  </g>
+  <g fill="#4E5B65">
+    <rect x="124" y="435" width="3" height="12" rx="1.5"/>
+    <rect x="130" y="431" width="3" height="20" rx="1.5"/>
+    <rect x="136" y="436" width="3" height="10" rx="1.5"/>
+    <rect x="142" y="433" width="3" height="16" rx="1.5"/>
+    <rect x="148" y="437" width="3" height="8" rx="1.5"/>
+    <rect x="154" y="432" width="3" height="18" rx="1.5"/>
+    <rect x="160" y="436" width="3" height="10" rx="1.5"/>
+    <rect x="166" y="438" width="3" height="6" rx="1.5"/>
+  </g>
+  <text x="70" y="463" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10.5">0:14</text>
+  <text x="250" y="463" text-anchor="end" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10.5">09:40</text>
+
+  <!-- Outgoing Text Bubble -->
+  <rect x="128" y="486" width="232" height="50" rx="18" fill="url(#outBubble)" stroke="#21C063" stroke-opacity="0.32"/>
+  <text x="142" y="510" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14">Swipe back &amp; glass animations smooth!</text>
+  <text x="326" y="527" text-anchor="end" fill="#B8D4C5" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="10.5">09:41</text>
+  <path d="M332 523 l3 3 l5.5 -5.5 M337 523 l3 3 l5.5 -5.5" fill="none" stroke="#53BDEB" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Floating Liquid Glass Composer Bar -->
+  <circle cx="38" cy="690" r="21" fill="url(#glassChrome)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <line x1="38" y1="682" x2="38" y2="698" stroke="#F2F4F7" stroke-width="2" stroke-linecap="round"/>
+  <line x1="30" y1="690" x2="46" y2="690" stroke="#F2F4F7" stroke-width="2" stroke-linecap="round"/>
+
+  <rect x="66" y="668" width="246" height="44" rx="22" fill="url(#glassChrome)" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <circle cx="88" cy="690" r="9" fill="none" stroke="#A0ADB6" stroke-width="1.5"/>
+  <circle cx="85" cy="688" r="1.2" fill="#A0ADB6"/>
+  <circle cx="91" cy="688" r="1.2" fill="#A0ADB6"/>
+  <path d="M84.5 692 a4 4 0 0 0 7 0" fill="none" stroke="#A0ADB6" stroke-width="1.3" stroke-linecap="round"/>
+  <text x="106" y="695" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14.5">Message</text>
+  <!-- Camera Icon inside composer -->
+  <rect x="278" y="684" width="16" height="11" rx="2.5" fill="none" stroke="#A0ADB6" stroke-width="1.5"/>
+  <circle cx="286" cy="689.5" r="2.5" fill="none" stroke="#A0ADB6" stroke-width="1.4"/>
+
+  <!-- Mic / Voice Note Glass Circle -->
+  <circle cx="340" cy="690" r="21" fill="#21C063"/>
+  <rect x="336.5" y="680" width="7" height="12" rx="3.5" fill="#08140D"/>
+  <path d="M333 690 a7 7 0 0 0 14 0 M340 697 v4" fill="none" stroke="#08140D" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Home Gesture Pill -->
+  <rect x="134" y="741" width="112" height="4" rx="2" fill="#F2F4F7" fill-opacity="0.35"/>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" width="760" height="560" role="img" aria-label="BlackWhat Welcome Screen and Liquid Glass Update Dialog">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0D1216"/>
+      <stop offset="100%" stop-color="#080C0F"/>
+    </linearGradient>
+    <linearGradient id="glassSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#222C34"/>
+      <stop offset="100%" stop-color="#141B20"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Left Card: Welcome to BlackWhat -->
+  <rect x="8" y="8" width="356" height="544" rx="34" fill="url(#cardBg)" stroke="#263038" stroke-width="1.8"/>
+  <rect x="242" y="34" width="100" height="28" rx="14" fill="#141B20" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <circle cx="258" cy="48" r="6" fill="none" stroke="#21C063" stroke-width="1.4"/>
+  <text x="298" y="52" text-anchor="middle" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="600">English ▾</text>
+
+  <!-- Brand Emblem -->
+  <circle cx="186" cy="176" r="54" fill="#21C063" fill-opacity="0.10" stroke="#21C063" stroke-opacity="0.32" stroke-width="1.5"/>
+  <rect x="148" y="148" width="60" height="36" rx="12" fill="#1C282F" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <rect x="164" y="172" width="60" height="36" rx="12" fill="#141F26" stroke="#21C063" stroke-opacity="0.65"/>
+  <circle cx="222" cy="150" r="14" fill="none" stroke="#21C063" stroke-width="2"/>
+  <rect x="210" y="198" width="14" height="13" rx="3" fill="#21C063"/>
+
+  <text x="186" y="294" text-anchor="middle" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="25" font-weight="700">Welcome to BlackWhat</text>
+  <text x="186" y="328" text-anchor="middle" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="13">Direct native Rust protocol, end-to-end encrypted.</text>
+  <text x="186" y="348" text-anchor="middle" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="13">Tap Agree and continue to pair your number.</text>
+
+  <!-- Primary CTA -->
+  <rect x="34" y="438" width="304" height="48" rx="24" fill="#21C063"/>
+  <text x="186" y="467" text-anchor="middle" fill="#08140D" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="15.5" font-weight="700">Agree and continue</text>
+  <text x="186" y="516" text-anchor="middle" fill="#63707A" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5">Native Update Guard Active • SHA-256 Verified</text>
+
+  <!-- Right Card: BlackWhat Update Sheet -->
+  <rect x="396" y="8" width="356" height="544" rx="34" fill="url(#cardBg)" stroke="#263038" stroke-width="1.8"/>
+  <circle cx="430" cy="44" r="15" fill="#182026" stroke="#FFFFFF" stroke-opacity="0.14"/>
+  <line x1="425" y1="39" x2="435" y2="49" stroke="#F2F4F7" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="435" y1="39" x2="425" y2="49" stroke="#F2F4F7" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="574" y="49" text-anchor="middle" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="15.5" font-weight="700">BlackWhat Update</text>
+
+  <!-- Green Update Icon -->
+  <rect x="550" y="76" width="48" height="48" rx="16" fill="#21C063" fill-opacity="0.14" stroke="#21C063" stroke-opacity="0.5"/>
+  <circle cx="574" cy="100" r="12" fill="none" stroke="#21C063" stroke-width="1.8"/>
+  <path d="M574 93 v12 M569 101 l5 5 l5 -5" fill="none" stroke="#21C063" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="574" y="152" text-anchor="middle" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="21" font-weight="700">Update available</text>
+  <text x="574" y="174" text-anchor="middle" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12">A newer verified build of BlackWhat is ready.</text>
+
+  <!-- Version, Size & Channel Badges (Stabil / Beta) -->
+  <rect x="444" y="192" width="66" height="24" rx="12" fill="#21C063" fill-opacity="0.16" stroke="#21C063" stroke-opacity="0.45"/>
+  <text x="477" y="208" text-anchor="middle" fill="#21C063" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="700">v1.0.70</text>
+
+  <rect x="518" y="192" width="62" height="24" rx="12" fill="#182026" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="549" y="208" text-anchor="middle" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="600">63 MB</text>
+
+  <rect x="588" y="192" width="56" height="24" rx="12" fill="#21C063" fill-opacity="0.22" stroke="#21C063" stroke-opacity="0.7"/>
+  <text x="616" y="208" text-anchor="middle" fill="#21C063" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="700">Stabil</text>
+
+  <rect x="652" y="192" width="52" height="24" rx="12" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-opacity="0.55"/>
+  <text x="678" y="208" text-anchor="middle" fill="#FBBF24" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="700">Beta</text>
+
+  <!-- Segmented Tabs -->
+  <rect x="422" y="232" width="304" height="32" rx="16" fill="#141B20" stroke="#FFFFFF" stroke-opacity="0.10"/>
+  <rect x="425" y="235" width="98" height="26" rx="13" fill="#2C3740"/>
+  <text x="474" y="252" text-anchor="middle" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="600">What's New</text>
+  <text x="574" y="252" text-anchor="middle" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="500">UI Fixes</text>
+  <text x="674" y="252" text-anchor="middle" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="11.5" font-weight="500">Bug Fixes</text>
+
+  <!-- Changelog Glass Card -->
+  <rect x="422" y="276" width="304" height="114" rx="18" fill="url(#glassSurface)" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <polygon points="443,298 445,303 450,303 446,306 447.5,311 443,308 438.5,311 440,306 436,303 441,303" fill="#21C063"/>
+  <text x="460" y="308" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5">Smoother Liquid Glass chat transitions</text>
+  <text x="460" y="325" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12">and progressive top blur</text>
+
+  <polygon points="443,346 445,351 450,351 446,354 447.5,359 443,356 438.5,359 440,354 436,351 441,351" fill="#21C063"/>
+  <text x="460" y="356" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12.5">APK signature verified directly in</text>
+  <text x="460" y="373" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12">native Rust update engine (.so)</text>
+
+  <!-- Action Buttons -->
+  <rect x="422" y="408" width="304" height="44" rx="22" fill="#193A29" stroke="#21C063" stroke-opacity="0.55"/>
+  <text x="574" y="435" text-anchor="middle" fill="#21C063" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14.5" font-weight="700">Update now</text>
+
+  <rect x="422" y="462" width="304" height="42" rx="21" fill="#141B20" stroke="#FFFFFF" stroke-opacity="0.12"/>
+  <text x="574" y="488" text-anchor="middle" fill="#F2F4F7" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="14" font-weight="600">Later</text>
+
+  <text x="574" y="528" text-anchor="middle" fill="#A0ADB6" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif" font-size="12">Skip this version</text>
+</svg>

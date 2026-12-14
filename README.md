@@ -11,7 +11,7 @@
 [![Core](https://img.shields.io/badge/Core-Native_Rust_Lite-0F5132?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/ClayAnonim/BlackWhatIos/releases)
 
 > **Tentang Proyek:** **BlackWhat** adalah klien WhatsApp versi **Lite** yang saya tulis ulang menggunakan core native **Rust** (`whatsapp-rust`) agar jauh lebih ringan, hemat RAM/baterai, dan responsif di Android (mendukung **64-bit `arm64-v8a`** dan **32-bit `armeabi-v7a`**), tanpa bloatware serta tetap E2EE langsung tanpa VPS perantara.  
-> Repositori ini merupakan **kanal distribusi rilis resmi (APK-only)**.
+> Repositori ini merupakan **kanal distribusi rilis resmi (APK-only)**. Kode sumber inti dan *signing keystore* dikelola terisolasi di repositori build privat demi menjaga keamanan protokol dan keaslian tanda tangan APK.
 
 </div>
 
